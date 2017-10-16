@@ -11,7 +11,13 @@ Date|Contest|Rank|A| B | C | D | E | F | G | H | I | J | K | L | M
 ## Nordic Collegiate Programming Contest (NCPC 2017)
 - [ ] A Airport Coffee
 - [ ] C Compass Card Sales
-- [ ] D Distinctive Character
+- [ ] D Distinctive Character 
 - [ ] F Fractal Tree
 - [ ] H Hubtown
 - [ ] K Kayaking Trip
+
+### D
+考虑两个二进制串不同的（对应）位的个数，称为「差异度」。比如，`101` 和 `100` 的差异度为 1。  
+建图： 2^k 个点，每个点代表一个数；若两个数（点） a, b 差异度为1，则在两点间连一条无向边。  
+这个图满足：a, b 两点的距离 = a, b 的差异度  
+点 v 与 输入的 n 个数（点）的相似度的最大值即差异度的最小值。在原图上将这 n 个点缩为 1 个点 s, 以s为源求最短路，取距 s 最远的点即可。 
