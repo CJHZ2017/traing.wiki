@@ -10,7 +10,7 @@ Date|Contest|Rank|A| B | C | D | E | F | G | H | I | J | K | L | M
 - [ ] E. English
 
 ### E
-容斥。
+~~容斥。~~
 ## Nordic Collegiate Programming Contest (NCPC 2017)
 - [ ] A Airport Coffee
 - [ ] C Compass Card Sales
