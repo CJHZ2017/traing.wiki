@@ -2,4 +2,8 @@ Welcome to the training wiki!
 
 ## Nordic Collegiate Programming Contest (NCPC 2017)
 - [ ] A Airport Coffee
-- [ ] B Best Relay Team
+- [ ] C Compass Card Sales
+- [ ] D Distinctive Character
+- [ ] F Fractal Tree
+- [ ] H Hubtown
+- [ ] K Kayaking Trip
